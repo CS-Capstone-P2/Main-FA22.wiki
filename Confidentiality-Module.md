@@ -1,4 +1,4 @@
-The Confidentiality Section which was developed in phase 1 has 3 pages: Confidentiality, Background, and Caesar Shift.
+The Confidentiality Module which was developed in phase 1 has 3 pages: Confidentiality, Background, and Caesar Shift.
 
 - The confidentiality page is covered by the confidentiality-lab-visualizer.html file which has an animation that displays the overall idea of encrypting data to send over the open internet.
 
