@@ -3,4 +3,4 @@
     * [Confidentiality](https://github.com/CS-Capstone-P2/Main-FA22/wiki/Confidentiality)
     * [Integrity](https://github.com/CS-Capstone-P2/Main-FA22/wiki/Integrity-Module)
     * [Availability](https://github.com/CS-Capstone-P2/Main-FA22/wiki/Availability-Module)
-* [HeartBleed Lab]()
+* [HeartBleed Lab](https://github.com/CS-Capstone-P2/Main-FA22/wiki/The-Cyber-Ed-HeartBleed-Lab)
