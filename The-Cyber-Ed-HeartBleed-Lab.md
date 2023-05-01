@@ -1,1 +1,7 @@
-TO-DO
+##Overview
+The HeartBleed which was developed in phase 3 has 2 pages: Introduction, and Instructions.
+
+- The introduction page is covered by the introduction-page.html file which has an introductory video produced by Zach Wilson that gives an overview of what the lab entails that way the user can have an idea if they want to continue further by downloading the lab and performing it themselves.
+
+- The instructions page is covered by the main-page.html file which has an instructional video produced by Zach Wilson that gives a step-by-step walkthrough of the heart bleed lab and a tutorial on how to download Virtualbox and set up the virtual machine for the lab. The video displayed is determined by the selected operating system which also gets automatically detected upon loading the page. 
+    - For Reference, the downloadable files are just over 2.4Gb in size and can be found linked in the [large-files release](https://github.com/CS-Capstone-P2/Main-FA22/releases/tag/large-files-link) in this repo which is also linked to our project's [google drive folder](https://drive.google.com/drive/folders/10sCXM-i52smxxqpzJe8Bj6PhqWmQymxn?usp=share_link) for publicly sharing these download files.
